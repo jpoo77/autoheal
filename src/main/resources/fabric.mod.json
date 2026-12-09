@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autoheal",
+  "version": "${version}",
+  "name": "AutoHeal",
+  "description": "Cura automáticamente a tu equipo de Cobblemon cada cierto tiempo.",
+  "authors": ["Tu nombre"],
+  "license": "MIT",
+  "icon": "assets/autoheal/icon.png",
+  "environment": "*",
+  "entrypoints": { "main": ["com.autoheal.AutoHealMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cobblemon": ">=1.7.0"
+  }
+}
